@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "68dcdb750859790ecb59619837e05b6276690d5bb663abe15fd2d90e13cdd5ff",
+  "bench": "msa",
+  "provenance": {
+    "backend": "claude",
+    "cli_version": "2.1.337 (Claude Code)",
+    "context": "none",
+    "development_id": "20261221T101956266348_msa_claude_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "9c9fa38b5f83cb13f34c0b4d76f4d3206a40f88939b1c682d704d51a0e15c723",
+    "mode": "agent",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "6e2fa5830b9312418da6cf8414884a6d3819a41dd71c3f13d24acb35d0ed1f7a",
+    "reasoning_effort": "max"
+  },
+  "schema_version": 1,
+  "software": "Quillwort"
+}
